@@ -1,0 +1,22 @@
+# Site identity
+title: "Anatomy, Concept, and Design Space of Blockchain Networks"
+description: "Paper page for Tran & Babar (2020), 2020 IEEE International Conference on Software Architecture (ICSA), pp. 125–134."
+author: "Nguyen Khoi Tran, M. Ali Babar"
+
+# Deployment
+baseurl: "/webpage-icsa2020-bc-network-anatomy"
+url: "https://nguyentran0212.github.io"
+
+# Markdown engine
+markdown: kramdown
+highlighter: rouge
+
+# Plugins (none for now — keep it simple)
+plugins: []
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
